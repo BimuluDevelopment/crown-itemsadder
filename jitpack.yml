@@ -1,0 +1,11 @@
+jdk:
+  - openjdk17
+
+before_install:
+  - sdk install maven 3.9.6
+  - sdk use maven 3.9.6
+
+install:
+  - java -version
+  - mvn -version
+  - mvn clean install -DskipTests -B -Dmaven.javadoc.skip=true
